@@ -17,14 +17,15 @@ export const metadata: Metadata = {
 
 export default function ProjectsPage() {
   return (
-    <div className="relative">
-      <div className="absolute h-full w-10 -left-12 top-14">
-        <Link href="/" className="sticky top-4">
-          <ArrowLeft className="size-4" />
-        </Link>
-      </div>
+    <>
+      <Link
+        href="/"
+        className="fixed top-36 left-[calc(50%_-_24rem)] hidden md:block"
+      >
+        <ArrowLeft className="size-4" />
+      </Link>
 
       <ProjectsList projects={projects} />
-    </div>
+    </>
   );
 }
